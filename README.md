@@ -16,8 +16,8 @@ The résumé PDF is included as `Prem_Patel_Resume.pdf`. Update `index.html` whe
 
 ## Publish
 
-The portfolio is a static site and needs no build step. It is published at [prempatel6288-spec.github.io/portfolio](https://prempatel6288-spec.github.io/portfolio/).
+The portfolio is a static site and needs no build step. Its source is in [prempatel6288-spec/prem-patel-portfolio](https://github.com/prempatel6288-spec/prem-patel-portfolio).
 
-For the existing `prempatel6288-spec/portfolio` repository, copy `index.html`, `styles.css`, `script.js`, `favicon.svg`, and `Prem_Patel_Resume.pdf` into its `docs/` directory, then push to `main`. GitHub Pages serves that folder. The repository root can retain its other project files.
+GitHub Pages is configured to publish the `main` branch from `/ (root)`. New commits to `main` publish automatically.
 
 Alternatively, deploy this folder with Vercel or Netlify; both can publish it as a static site without a build command.
