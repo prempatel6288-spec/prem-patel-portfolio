@@ -2,6 +2,8 @@
 
 A lightweight, responsive portfolio built with plain HTML, CSS, and JavaScript.
 
+**Live site:** [prempatel6288-spec.github.io/prem-patel-portfolio](https://prempatel6288-spec.github.io/prem-patel-portfolio/)
+
 ## Preview locally
 
 Open `index.html` in a browser, or start a local server from this folder:
