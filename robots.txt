@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prempatel6288-spec.github.io/prem-patel-portfolio/sitemap.xml
